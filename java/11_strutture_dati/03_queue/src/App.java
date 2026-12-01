@@ -6,10 +6,12 @@
  */
 
 import java.util.LinkedList;
+import java.util.Queue;
 
 public class App {
     public static void main(String[] args) throws Exception {
         LinkedList<String> personeInCoda = new LinkedList<String>();
+        //Queue<String> personeInCoda = new LinkedList<String>();
         
         // Aggiunta di persone alla coda
         personeInCoda.add("Signora Maria");

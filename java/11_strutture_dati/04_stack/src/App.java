@@ -6,10 +6,12 @@
  */
 
 import java.util.LinkedList;
+import java.util.Stack;
 
 public class App {
     public static void main(String[] args) throws Exception {
         LinkedList<String> browserHistory = new LinkedList<String>();
+        //Stack<String> browserHistoryStack = new Stack<String>();
         
         // Aggiunta di elementi alla pila. Push aggiunge un elemento in cima alla pila (ultimo ad entrare, primo ad uscire)
         browserHistory.push("https://www.google.com");
